@@ -1,6 +1,6 @@
 #Stage1: Lets build the app
 
-FROM node:alphine as build
+FROM node:alpine as build
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
